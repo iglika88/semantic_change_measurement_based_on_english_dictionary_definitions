@@ -19,19 +19,18 @@ The following files implement the semantic change calculation experiments based 
 Each script reproduces the experimental pipeline for one language pair.
 
 
+
 ## Hebrew False Friends Dataset
 
-This dataset includes 50 homographs that exist in both Ancient (Biblical) and Modern Hebrew but have significantly different meanings. The dataset may be suitable for automatic model evaluation as well as academic/educational applications.
+This dataset comprises 94 diachronic false-friend pairs in Biblical and Modern Hebrew. It may be used for automatic model evaluation, linguistic research and educational applications.
 
-The pairs were derived through a crawl of Biblical and Modern Hebrew dictionaries and the calculation of cosine distance based on the words' English definitions as represented by two transformer models ([**all-MiniLM-L6-v2**](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [**paraphrase-multilingual-MiniLM-L12-v2**](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2)).
+The pairs were identified automatically by matching unvocalised Hebrew forms across Biblical and Modern Hebrew dictionaries and calculating cosine distance between their English definitions using two transformer models ([**all-MiniLM-L6-v2**](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [**paraphrase-multilingual-MiniLM-L12-v2**](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2)).
 
-- [**false_friends_BH_vs_MH_final.xlsx**](./false_friends_BH_vs_MH_final.xlsx)  
-  dataset in Excel format  
-  
-Note: The dataset is encoded in UTF-8. If Hebrew characters do not display correctly in the browser preview, please download the file to view it properly.
+- [**hebrew_all_annotated.csv**](./hebrew_false_friends_dataset/hebrew_all_annotated.csv) — All 200 candidate pairs, including individual annotations and final adjudicated categories.
+- [**hebrew_false_friends.csv**](./hebrew_false_friends_dataset/hebrew_false_friends.csv) — Final dataset of 94 false-friend pairs in CSV format.
+- [**hebrew_false_friends.xlsx**](./hebrew_false_friends_dataset/hebrew_false_friends.xlsx) — Final dataset in Excel format.
 
-- [**false_friends_BH_vs_MH_final.csv**](./false_friends_BH_vs_MH_final.csv)  
-  dataset in CSV format
+**Note:** The CSV files are encoded in UTF-8. If Hebrew characters do not display correctly in the browser preview, please download the files.
 
 
 ## Dictionary resources used
