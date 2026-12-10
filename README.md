@@ -29,28 +29,11 @@ The pairs were identified automatically by matching unvocalised Hebrew forms acr
 - [**hebrew_all_annotated.csv**](./hebrew_false_friends_dataset/hebrew_all_annotated.csv) — All 200 candidate pairs, including individual annotations and final adjudicated categories.
 - [**hebrew_false_friends.csv**](./hebrew_false_friends_dataset/hebrew_false_friends.csv) — Final dataset of 94 false-friend pairs in CSV format.
 - [**hebrew_false_friends.xlsx**](./hebrew_false_friends_dataset/hebrew_false_friends.xlsx) — Final dataset in Excel format.
+- [**hebrew_false_friends.py**](./hebrew_false_friends_dataset/hebrew_false_friends.py) — Code for derivation of candidate word pairs. 
 
 **Note:** The CSV files are encoded in UTF-8. If Hebrew characters do not display correctly in the browser preview, please download the files.
 
 
-## Dictionary resources used
-
-Biblical Hebrew lexical data were extracted from:
-
-- **Open Scriptures Hebrew Lexicon (Brown–Driver–Briggs Hebrew and English Lexicon)**  
-  https://github.com/openscriptures/HebrewLexicon
-
-Lemma forms were obtained from the accompanying **LexicalIndex.xml** index.
-
-Modern Hebrew lexical items were obtained from:
-
-- **Kaikki.org Hebrew dictionary dataset**  
-  https://kaikki.org/dictionary/Hebrew/
-
-Derived from Wiktionary using:
-
-- **Wiktextract**  
-  https://github.com/tatuylonen/wiktextract
 
 
 
