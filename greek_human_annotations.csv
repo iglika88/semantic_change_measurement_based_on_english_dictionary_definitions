@@ -1,0 +1,101 @@
+﻿item_id,lemma,biblical_first_definition,modern_first_definition,distance,original_lemma,automatic_band,assignment,annotator_1,annotator_2,source_item_id,n_annotations,flagged_invalid,scope_flag,consensus_exact,gold_provisional,human_mean,use_for_evaluation
+GR001,απεριτμητος,uncircumcised,uncircumcised,0.0,απεριτμητοσ,1,annotator_2,,1,GR001,1,False,,,1,1.0,True
+GR002,βαθυς,deep,deep,0.0,βαθυσ,1,both,1,1,GR002,2,False,,1,1,1.0,True
+GR003,βροντη,thunder,thunder,0.0,βροντη,1,annotator_1,1,,GR003,1,False,,,1,1.0,True
+GR004,εκεινος,that,that,0.0,εκεινοσ,1,both,1,1,GR004,2,False,,1,1,1.0,True
+GR005,καθολικος,catholic,catholic,0.0,καθολικοσ,1,both,2,1,GR005,2,False,,,1,1.5,True
+GR006,μελι,honey,honey,0.0,μελι,1,annotator_1,1,,GR006,1,False,,,1,1.0,True
+GR007,πεντε,five,five,0.0,πεντε,1,both,1,1,GR007,2,False,,1,1,1.0,True
+GR008,πηλος,clay,clay,0.0,πηλοσ,1,both,1,1,GR008,2,False,,1,1,1.0,True
+GR009,πλουσιος,rich,rich,0.0,πλουσιοσ,1,annotator_2,,1,GR009,1,False,,,1,1.0,True
+GR010,προβλεπω,to foresee,to foresee,0.0,προβλεπω,1,both,1,1,GR010,2,False,,1,1,1.0,True
+GR011,προθυμος,willing,willing,0.0,προθυμοσ,1,annotator_1,1,,GR011,1,False,,,1,1.0,True
+GR012,πρωτος,first,first,0.0,πρωτοσ,1,annotator_2,,1,GR012,1,False,,,1,1.0,True
+GR013,ρεω,to flow,to flow,0.0,ρεω,1,annotator_1,1,,GR013,1,False,,,1,1.0,True
+GR014,συγγενεια,kinship,kinship,0.0,συγγενεια,1,annotator_1,1,,GR014,1,False,,,1,1.0,True
+GR015,σφαγη,slaughter,slaughter,0.0,σφαγη,1,both,1,1,GR015,2,False,,1,1,1.0,True
+GR016,τρεμω,to tremble,to tremble,0.0,τρεμω,1,annotator_2,,1,GR016,1,False,,,1,1.0,True
+GR017,χρονος,time,time,0.0,χρονοσ,1,annotator_2,,1,GR017,1,False,,,1,1.0,True
+GR018,βραδυς,slow,slow,5.960464477539062e-08,βραδυσ,1,both,1,1,GR018,2,False,,1,1,1.0,True
+GR019,ερχομαι,to come,to come,5.960464477539062e-08,ερχομαι,1,both,1,1,GR019,2,False,,1,1,1.0,True
+GR020,ζωη,life,life,5.960464477539062e-08,ζωη,1,both,1,1,GR020,2,False,,1,1,1.0,True
+GR021,αετος,an eagle,eagle,0.0265655517578125,αετοσ,1,both,1,1,GR021,2,False,,1,1,1.0,True
+GR022,ναζαρηνος,a Nazarene,Nazarene,0.03481853008270264,ναζαρηνοσ,1,annotator_2,,1,GR022,1,False,,,1,1.0,True
+GR023,δοκος,a beam,beam,0.04065883159637451,δοκοσ,1,both,1,1,GR023,2,False,,1,1,1.0,True
+GR024,σκελος,the leg,leg,0.05396705865859985,σκελοσ,1,both,1,3,GR024,2,False,,,1,2.0,True
+GR025,μητρα,the womb,womb,0.06143605709075928,μητρα,1,annotator_1,1,,GR025,1,False,,,1,1.0,True
+GR026,υστερος,"latter, later",later,0.09136182069778442,υστεροσ,2,annotator_2,,1,GR026,1,False,,,1,1.0,True
+GR027,αρπαζω,to seize,to snatch,0.1427613496780396,αρπαζω,2,annotator_2,,3,GR027,1,False,,,3,3.0,True
+GR028,συνεργος,a fellow-worker,coworker,0.1560848951339722,συνεργοσ,2,both,1,0,GR028,2,True,,,0,,False
+GR029,ελευθερια,liberty,freedom,0.1599129438400269,ελευθερια,2,annotator_1,1,,GR029,1,False,,,1,1.0,True
+GR030,αποθηκη,a storehouse,storeroom,0.1640642881393433,αποθηκη,2,annotator_2,,2,GR030,1,False,,,2,2.0,True
+GR031,ναυτης,a seaman,sailor,0.1640666723251343,ναυτησ,2,annotator_1,1,,GR031,1,False,,,1,1.0,True
+GR032,αφθαρτος,imperishable,indestructible,0.1915731430053711,αφθαρτοσ,2,both,1,1,GR032,2,False,,1,1,1.0,True
+GR033,εκλυω,"to loose, release",to release,0.1966825723648071,εκλυω,2,annotator_2,,4,GR033,1,False,,,4,4.0,True
+GR034,λογικος,reasonable,logical,0.2038254141807556,λογικοσ,2,both,1,2,GR034,2,False,,,1,1.5,True
+GR035,διανεμω,"to distribute, divide",to distribute,0.2217931151390076,διανεμω,2,annotator_2,,1,GR035,1,False,,,1,1.0,True
+GR036,ταχυς,"quick, swift, speedy",fast,0.2242063283920288,ταχυσ,2,annotator_2,,1,GR036,1,False,,,1,1.0,True
+GR037,λυχνος,a lamp,oil lamp,0.2267776727676392,λυχνοσ,2,both,1,3,GR037,2,False,,,1,2.0,True
+GR038,καταδικαζω,to pass sentence upon,to sentence,0.240386962890625,καταδικαζω,2,annotator_2,,3,GR038,1,False,,,3,3.0,True
+GR039,συνοδευω,to journey with,to accompany,0.2555066347122192,συνοδευω,2,annotator_1,1,,GR039,1,False,,,1,1.0,True
+GR040,γινομαι,"to come into being, be born, arise, come on",to become,0.2682884335517883,γινομαι,2,both,1,3,GR040,2,False,,,1,2.0,True
+GR041,ευθυς,"straight, direct",direct,0.2754165530204773,ευθυσ,2,both,1,1,GR041,2,False,,1,1,1.0,True
+GR042,ανωφελης,unprofitable,useless,0.2861509323120117,ανωφελησ,2,both,2,2,GR042,2,False,,2,2,2.0,True
+GR043,θνητος,subject to death,mortal,0.2930559515953064,θνητοσ,2,both,1,2,GR043,2,False,,,1,1.5,True
+GR044,ολοκληρος,complete,whole,0.2971748113632202,ολοκληροσ,2,annotator_1,1,,GR044,1,False,,,1,1.0,True
+GR045,τεχνη,"art, craft, trade",art,0.2981057167053223,τεχνη,2,both,2,2,GR045,2,False,,2,2,2.0,True
+GR046,σοφος,"skilled, clever, wise",wise,0.299368143081665,σοφοσ,2,both,1,2,GR046,2,False,,,1,1.5,True
+GR047,τοτε,"then, at that time",then,0.3040517568588257,τοτε,2,annotator_1,1,,GR047,1,False,,,1,1.0,True
+GR048,προθυμια,eagerness,willingness,0.3177227377891541,προθυμια,2,both,2,2,GR048,2,False,,2,2,2.0,True
+GR049,αθωος,unpunished,innocent,0.33834,αθωος,2,annotator_1,1,,GR068,1,False,,,1,1.0,True
+GR050,ραβδος,"a staff, rod",rod,0.3367674350738525,ραβδοσ,2,both,1,2,GR050,2,False,,,1,1.5,True
+GR051,τελειος,"having reached its end, finished, mature, complete, perfect",perfect,0.3967562913894653,τελειοσ,3,both,2,2,GR051,2,False,,2,2,2.0,True
+GR052,απεραντος,endless,vast,0.4129502773284912,απεραντοσ,3,both,2,1,GR052,2,False,,,1,1.5,True
+GR053,ορθος,straight,upright,0.4243855476379395,ορθοσ,3,annotator_1,1,,GR053,1,False,,,1,1.0,True
+GR054,φανερος,open,apparent,0.4309109449386597,φανεροσ,3,annotator_1,1,,GR054,1,False,,,1,1.0,True
+GR055,θυμιαμα,fragrant stuff,incense resin,0.4385302066802979,θυμιαμα,3,annotator_1,1,,GR055,1,False,,,1,1.0,True
+GR056,σκυθρωπος,of a gloomy countenance,morose,0.445452094078064,σκυθρωποσ,3,both,2,2,GR056,2,False,,2,2,2.0,True
+GR057,αφαντος,invisible,vanished,0.4582351446151733,αφαντοσ,3,both,2,2,GR057,2,False,,2,2,2.0,True
+GR058,αδικια,injustice,wrong,0.4670484066009521,αδικια,3,both,2,0,GR058,2,True,,,0,,False
+GR059,ενταλμα,a precept,order,0.4673874974250793,ενταλμα,3,annotator_2,,2,GR059,1,False,,,2,2.0,True
+GR060,αναμενω,to await,to expect,0.4729570150375366,αναμενω,3,annotator_2,,1,GR060,1,False,,,1,1.0,True
+GR061,ειλικρινης,"unalloyed, pure",sincere,0.4802529215812683,ειλικρινησ,3,annotator_2,,2,GR061,1,False,,,2,2.0,True
+GR062,λογισμος,a reasoning,calculation,0.487217903137207,λογισμοσ,3,both,2,3,GR062,2,False,,,2,2.5,True
+GR063,καλος,fair,good,0.4918853044509888,καλοσ,3,annotator_1,1,,GR063,1,False,,,1,1.0,True
+GR064,ανατολη,a rising,east,0.4923273921012878,ανατολη,3,both,1,1,GR064,2,False,,1,1,1.0,True
+GR065,συστατικος,"for putting together, constructive",constituent,0.5220338106155396,συστατικοσ,3,both,3,1,GR065,2,False,,,1,2.0,True
+GR066,κοκκινος,scarlet,red,0.5235774517059326,κοκκινοσ,3,annotator_2,,1,GR066,1,False,,,1,1.0,True
+GR067,ναρδος,nard,valerian,0.5437638759613037,ναρδοσ,3,both,2,0,GR067,2,True,,,0,,False
+GR068,ζευς,Zeus,Jupiter,0.5468881726264954,ζευσ,3,both,1,1,GR068,2,False,proper_name,1,1,1.0,False
+GR069,ουσια,substance,being,0.5545362234115601,ουσια,3,both,1,2,GR069,2,False,,,1,1.5,True
+GR070,ψυχη,breath,soul,0.556889533996582,ψυχη,3,both,1,2,GR070,2,False,,,1,1.5,True
+GR071,εξοχη,a projection,protrusion,0.5689679384231567,εξοχη,3,annotator_1,1,,GR071,1,False,,,1,1.0,True
+GR072,αλυπος,free from grief,untroubled,0.5742586255073547,αλυποσ,3,annotator_2,,0,GR072,1,True,,,0,,False
+GR073,βασανος,touchstone,probe,0.5807622075080872,βασανοσ,3,both,0,4,GR073,2,True,,,0,,False
+GR074,παραλλαγη,change,variant,0.5938495993614197,παραλλαγη,3,annotator_1,2,,GR074,1,False,,,2,2.0,True
+GR075,τρεφω,"to make to grow, bring up, rear",to feed,0.6021584272384644,τρεφω,3,annotator_2,,3,GR075,1,False,,,3,3.0,True
+GR076,αναμαρτητος,without missing,sinless,0.6075617074966431,αναμαρτητοσ,4,annotator_1,1,,GR076,1,False,,,1,1.0,True
+GR077,διαφερω,to carry through,to differ,0.6135712265968323,διαφερω,4,annotator_1,3,,GR077,1,False,,,3,3.0,True
+GR078,φαντασμα,"an appearance, apparition",ghost,0.6171517372131348,φαντασμα,4,both,2,3,GR078,2,False,,,2,2.5,True
+GR079,υπερβολη,a throwing beyond,exaggeration,0.6348884105682373,υπερβολη,4,both,2,4,GR079,2,False,,,2,3.0,True
+GR080,σημαινω,"to give a sign, signify, indicate",to mean,0.6372409462928772,σημαινω,4,annotator_1,1,,GR080,1,False,,,1,1.0,True
+GR081,ανθυπατος,supreme,proconsul or provincial governor,0.6388429403305054,ανθυπατοσ,4,both,1,3,GR081,2,False,,,1,2.0,True
+GR082,κατα,down,versus,0.6453709602355957,κατα,4,both,1,1,GR082,2,False,,1,1,1.0,True
+GR083,θυρεος,a door-stone,coat of arms,0.6465941667556763,θυρεοσ,4,both,3,4,GR083,2,False,,,3,3.5,True
+GR084,αγορα,an assembly,agora,0.6653261184692383,αγορα,4,both,2,3,GR084,2,False,,,2,2.5,True
+GR085,οπλιζω,to make ready,to arm,0.673927903175354,οπλιζω,4,annotator_2,,2,GR085,1,False,,,2,2.0,True
+GR086,κυριος,having power,mister,0.6741402745246887,κυριοσ,4,annotator_2,,4,GR086,1,False,,,4,4.0,True
+GR087,βαθμος,a step,grade,0.6743638515472412,βαθμοσ,4,annotator_2,,4,GR087,1,False,,,4,4.0,True
+GR088,αξιος,of weight,deserving,0.6828411817550659,αξιοσ,4,both,1,4,GR088,2,False,,,1,2.5,True
+GR089,θησαυρος,a place of safe keeping,treasure,0.7012348175048828,θησαυροσ,4,both,1,2,GR089,2,False,,,1,1.5,True
+GR090,κραυγαζω,to bay,to shout loudly,0.7047618627548218,κραυγαζω,4,both,2,1,GR090,2,False,,,1,1.5,True
+GR091,φοβος,flight,fear,0.7050873041152954,φοβοσ,4,annotator_1,1,,GR091,1,False,,,1,1.0,True
+GR092,σπαταλαω,to live riotously,to waste,0.7053817510604858,σπαταλαω,4,annotator_1,4,,GR092,1,False,,,4,4.0,True
+GR093,προβαλλω,to throw before,to present itself,0.7072036266326904,προβαλλω,4,both,1,2,GR093,2,False,,,1,1.5,True
+GR094,παραμυθια,encouragement,Paramythia,0.7078350782394409,παραμυθια,4,annotator_2,,4,GR094,1,False,possible_toponym_gloss,,4,4.0,False
+GR095,πορνη,a prostitute,harlot,0.7104784250259399,πορνη,4,annotator_2,,1,GR095,1,False,,,1,1.0,True
+GR096,φαγος,a glutton,phage,0.7255294919013977,φαγοσ,4,annotator_1,3,,GR096,1,False,,,3,3.0,True
+GR097,αποκριμα,a judicial sentence,secretion,0.7516101002693176,αποκριμα,4,annotator_1,3,,GR097,1,False,,,3,3.0,True
+GR098,κλεος,a rumour,renown,0.7779940366744995,κλεοσ,4,both,1,4,GR098,2,False,,,1,2.5,True
+GR099,επιτροπη,"power to decide, authority",panel,0.8339197039604187,επιτροπη,4,annotator_2,,2,GR099,1,False,,,2,2.0,True
+GR100,σκαφη,anything scooped out,wash tub,0.8417170643806458,σκαφη,4,both,2,4,GR100,2,False,,,2,3.0,True
