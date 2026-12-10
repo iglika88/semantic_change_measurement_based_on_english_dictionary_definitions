@@ -31,11 +31,10 @@ The pairs were identified automatically by matching unvocalised Hebrew forms acr
 - [**hebrew_false_friends.xlsx**](./hebrew_false_friends_dataset/hebrew_false_friends.xlsx) — Final dataset in Excel format.
 - [**hebrew_false_friends.py**](./hebrew_false_friends_dataset/hebrew_false_friends.py) — Code for derivation of candidate word pairs. 
 
-**Note:** The CSV files are encoded in UTF-8. If Hebrew characters do not display correctly in the browser preview, please download the files.
 
+## Greek Human Annotation Dataset
 
-
-
+- [**greek_human_annotations.csv**](./greek_human_annotations.csv) - This dataset comprises 100 Ancient and Modern Greek word pairs selected for the human evaluation of the proposed semantic change measurement method. The dataset includes the individual anonymised annotations, a conservative provisional human reference (retaining the lower rating in cases of disagreement), and the mean of the available human ratings for valid pairs. It also contains the automatically calculated semantic distances and corresponding bands.
 
 
 ## Citation
