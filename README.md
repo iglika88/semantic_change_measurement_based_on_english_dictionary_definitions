@@ -37,6 +37,12 @@ The pairs were identified automatically by matching unvocalised Hebrew forms acr
 - [**greek_human_annotations.csv**](./greek_human_annotations.csv) - This dataset comprises 100 Ancient and Modern Greek word pairs selected for the human evaluation of the proposed semantic change measurement method. The dataset includes the individual anonymised annotations, a conservative provisional human reference (retaining the lower rating in cases of disagreement), and the mean of the available human ratings for valid pairs. It also contains the automatically calculated semantic distances and corresponding bands.
 
 
+## Additional Information 
+- [**detailed_results_table.pdf**](./detailed_results_table.pdf) — Detailed table of experimentation results resulting from different preprocessing settings.
+- [**methodological_choices.pdf**](./methodological_choices.pdf) — Language-specific methodological choices for the calculation of cosine distance between dictionary definitions.
+
+
+
 ## Citation
 
 If you use this code in your research, please cite the corresponding article.
