@@ -1,8 +1,8 @@
-# Measurement of Multilingual Diachronic Semantic Change Using English-Language Dictionary Definitions
+# Measurement of Historical Semantic Distance Using English-Language Dictionary Definitions
 
 This repository accompanies the article:
 
-> **Measurement of Multilingual Diachronic Semantic Change Using English-Language Dictionary Definitions**
+> **Measurement of Historical Semantic Distance Using English-Language Dictionary Definitions**
 
 It contains the scripts required to replicate the experiments described in the paper.
 
